@@ -1,20 +1,20 @@
 # Gaming-Autoclicker
 
-Autoclicker pro Windows s nastavením frekvence a klávesou F6.
+A Windows auto-clicker with adjustable click frequency and an F6 shortcut.
 
-## Spuštění
+## Run from source
 
-Použijte Python 3 a spusťte příkazy z kořenové složky repozitáře.
+Use Python 3 and run these commands from the repository root.
 
 ```powershell
 python -m pip install customtkinter pyautogui keyboard
 python "gaming_autoclicker.py"
 ```
 
-## Použití
+## Usage
 
-Nastavte frekvenci kliknutí v okně aplikace. Klávesou F6 klikání spustíte i zastavíte.
+Set the click frequency in the app. Press F6 to start or stop clicking.
 
-## Licence
+## License
 
 [GNU General Public License v3.0](LICENSE)
